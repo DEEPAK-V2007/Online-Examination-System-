@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225230044
+# Name: DEEPAK V
+# Date: 01-12-2026
 
 
 # AIM:
@@ -39,7 +39,7 @@ Specifying the context and requirements of a system
 
 
 
-
+<img width="1100" height="821" alt="image" src="https://github.com/user-attachments/assets/6fc59f74-75e7-41ba-8e78-932796e53bb1" />
 
 
 
@@ -59,12 +59,20 @@ Create detailed charts that…
 
 
 
+<img width="1100" height="913" alt="image" src="https://github.com/user-attachments/assets/7e2b0bb2-6758-4a82-aeb7-438d54c4a92d" />
+
+
+
+
 # COMMUNICTION DIAGRAM:
 
 A communication diagram offers the same information as a sequence diagram, but while a sequence diagram emphasizes the time and order of events, a communication diagram emphasizes the messages exchanged between objects in an application. Sequence diagrams can fall short of offering the "big picture."
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+
+
+<img width="1100" height="893" alt="image" src="https://github.com/user-attachments/assets/7b2e7073-3717-463e-8060-e0c70429ec12" />
 
 
 
