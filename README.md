@@ -87,6 +87,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="1100" height="836" alt="image" src="https://github.com/user-attachments/assets/7ab50f8d-6829-4bf3-9fcd-24ac634bb2c4" />
 
 
 
@@ -106,6 +107,9 @@ Describe the steps performed in a UML use case.
 
 
 
+<img width="1100" height="906" alt="image" src="https://github.com/user-attachments/assets/c2a6a9da-3822-484e-b8a8-f9f0e547677a" />
+
+
 
 # SEQUENCE DIAGRAM
 
@@ -123,6 +127,10 @@ Represent the details of UML use cases.
 Model the logic of a sophisticated procedure, function, or operation. See how objects and components interact with each other to complete a process.
 
 Plan and understand the detailed functionality of an existing or future scenario.
+
+
+<img width="1100" height="817" alt="image" src="https://github.com/user-attachments/assets/22b46f8f-b99a-4ddd-bac7-8eb969721399" />
+
 
 
 
